@@ -58,9 +58,9 @@ My focus now is **applied AI**: agents, LLMs and process automation — knowing 
 
 <img src="assets/streak.svg" width="100%" alt="Contribution streak"/>
 
-<!-- Optional: the Fellowship walking through the contribution grid (needs .github/workflows/fellowship-snake.yml to run once)
+
 <p align="center"><img src="https://raw.githubusercontent.com/TallesDiniz/TallesDiniz/output/fellowship-snake.svg" width="100%" alt="Contribution walk"/></p>
--->
+
 
 <img src="assets/header-palantir.svg" width="100%" alt="The Palantír"/>
 
