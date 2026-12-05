@@ -1,70 +1,74 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:3c3836,100:d79921&height=200&section=header&text=Talles%20Diniz&fontSize=50&fontColor=ebdbb2&fontAlignY=38&desc=Adventurer%20of%20the%20code&descSize=18&descAlignY=58)
+<img src="assets/hero.svg" width="100%" alt="Talles Diniz — Automation, data & applied AI"/>
 
-# 🧙‍♂️ Hello, I'm Talles 👋
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=D79921&center=true&vCenter=true&width=600&lines=Forging+my+path+one+commit+at+a+time;Bridging+business+and+dev;Data+%26+Project+Management+in+the+making)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=21&duration=3200&pause=1400&color=D9B862&center=true&vCenter=true&width=760&lines=I+automate+real+business+processes;From+VBA+macros+to+production+data+pipelines;Now+forging%3A+AI+agents+inside+real+systems" alt="Typing SVG"/></a>
 
 </div>
 
-# 🗺️ About Me:
-Like a hobbit leaving the Shire, I am a developer in constant evolution, on a journey of building practical projects to sharpen my programming skills and problem-solving abilities.<br><br>Currently, I'm an intern at **Grupo JCA**, a holding of bus transportation companies, working at the crossroads of data and project management. I track down bugs in a system, act as a messenger between the business area and the development team, and work with data using Excel, Google Sheets and Power BI.<br><br>My quest is to grow into a project manager and, one day, a CTO, building scalable and impactful solutions along the way.
+<img src="assets/header-road.svg" width="100%" alt="The Road So Far"/>
 
-## 🧭 Current Quest
-- 📚 **Learning:** Power BI (Santander Bootcamp) and AI for Data (IBM Bootcamp)
-- 💬 **Ask me about:** React and TypeScript frontends, tracking down bugs, bridging business and development teams, Power BI, Excel and Google Sheets
+I'm a **Digital Products intern at Grupo JCA** (charter & tourism transport), where I built a pipeline that automates the company's device report — **MDM → database → Power BI** — turning 30–40 minutes of weekly manual work into **two actions**.
 
-## 🔮 Palantír (Reach Me):
-*Seeing stones connect distant lands. Find me on any of them.*
+Before that I worked in **sales** (KNN Idiomas: +90% visits, temporary team lead) and on a **print-shop floor** (ECODECOR: ran 5 plotters and automated CorelDRAW with VBA). I learned processes from the inside before automating them.
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tallesdinizz) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/talles-diniz-dev) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tallessdiniz@gmail.com)
+My focus now is **applied AI**: agents, LLMs and process automation — knowing where AI helps, and where it doesn't belong. I study Systems Analysis & Development at **Fatec Mogi das Cruzes**.
 
-# 🗡️ Tech Stack: The Fellowship
-*Nine companions for the journey.*
+<img src="assets/header-map.svg" width="100%" alt="Map of the Journey"/>
 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+<img src="assets/map.svg" width="100%" alt="Map: The Shire (KNN Idiomas, sales) → Bree (ECODECOR, VBA automation) → Minas Tirith (Grupo JCA, data pipeline in production) → Mount Doom (AI agents, the quest ahead). Side road to Rivendell: Fatec."/>
 
-### 📜 Scrolls of Data
-![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=google-sheets&logoColor=white)
+<img src="assets/header-quest.svg" width="100%" alt="The One Quest"/>
 
-# ⚔️ Quests Completed
-*Journeys already walked, each one a lesson learned.*
+<img src="assets/quest.svg" width="100%" alt="Case study: operational report automation. Before: 6 manual steps, 30–40 min/week. After: 2 actions. Pipeline: e-mail CSV → Apps Script → Google Sheets → PowerShell → star schema (8 tables) → Power BI (4 pages). 495 devices classified, 44 critical cases surfaced, 50 data-quality gaps exposed."/>
 
-| Quest | What it does | Stack |
-| --- | --- | --- |
-| 💰 **[CryptoNow](https://github.com/TallesDiniz/CryptoNow)** · *The Hoard of Erebor*<br>[🌐 Live demo](https://crypto-now-puce.vercel.app) | Web app to track cryptocurrency market data: search by symbol and see prices, 24h high/low, volume and market cap in BRL. | React · TypeScript · Vite · React Router |
-| 🔗 **[DevDiniz](https://github.com/TallesDiniz/DevDiniz)** · *The Beacons of Gondor*<br>[🌐 Live demo](https://dev-diniz-swart.vercel.app/) | Linktree-inspired platform to create and manage your personal links on a single shareable page, with Firebase authentication. | React · TypeScript · Tailwind CSS · Firebase |
-| 🏦 **[ByteBank](https://github.com/TallesDiniz/bytebank-jdbc)** · *The Treasury of Minas Tirith*<br>[🌐 Live demo](https://bytebank-jdbc.vercel.app) | Full stack banking simulation (accounts, deposits, withdrawals, transfers). I built the React frontend, added the Spring Boot REST API and handled the deployment. Java + JDBC backend by [@Pgustavols](https://github.com/Pgustavols). | React · TypeScript · Tailwind CSS · Spring Boot · PostgreSQL |
-| 🗳️ **[ODS Fatec MC](https://github.com/TallesDiniz/ods-fatec-mc)** · *The Council of Elrond*<br>[🌐 Live demo](https://ods-fatec-mc.vercel.app) | Interactive voting and certificate system for the SDG (ODS) Conference at Fatec Mogi das Cruzes. Team project, where I contributed to the frontend. | React · JavaScript · CSS Modules |
-| 🐾 **[ZoeShop](https://github.com/TallesDiniz/ZoeShop)** · *The Market of Bree*<br>[🌐 Live demo](https://zoe-shop.vercel.app) | Responsive pet shop e-commerce with product catalog, shopping cart and checkout flow with form validation. | React · TypeScript · Tailwind CSS · Context API |
-
----
-
-# 📖 GitHub Stats: The Red Book of Westmarch
-*A chronicle of every step of the journey.*
+<img src="assets/header-quests.svg" width="100%" alt="Quests Completed"/>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TallesDiniz&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=false" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TallesDiniz&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
+  <a href="https://tallesdiniz.github.io/roota-control-bugs-implementacoes/"><img src="assets/card-roota.svg" width="49%" alt="ROOTA Control"/></a>
+  <a href="https://web-carros-five.vercel.app"><img src="assets/card-webcarros.svg" width="49%" alt="Web Carros"/></a>
+  <a href="https://github.com/TallesDiniz/farmacia-poo"><img src="assets/card-farmacia.svg" width="49%" alt="Pharmacy API"/></a>
+  <a href="https://bytebank-jdbc.vercel.app"><img src="assets/card-bytebank.svg" width="49%" alt="ByteBank"/></a>
 </p>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=TallesDiniz&theme=gruvbox&hide_border=false" />
+  <b>ROOTA Control</b> <a href="https://tallesdiniz.github.io/roota-control-bugs-implementacoes/">docs</a> ·
+  <b>Web Carros</b> <a href="https://github.com/TallesDiniz/Web-Carros">code</a> / <a href="https://web-carros-five.vercel.app">live</a> ·
+  <b>Pharmacy API</b> <a href="https://github.com/TallesDiniz/farmacia-poo">code</a> ·
+  <b>ByteBank</b> <a href="https://github.com/TallesDiniz/bytebank-jdbc">code</a> / <a href="https://bytebank-jdbc.vercel.app">live</a>
+  <br/>
+  <sub><i>Lesser roads:</i>
+  <a href="https://github.com/TallesDiniz/CryptoNow">CryptoNow</a> ·
+  <a href="https://github.com/TallesDiniz/DevDiniz">DevDiniz</a> ·
+  <a href="https://github.com/TallesDiniz/ZoeShop">ZoeShop</a> ·
+  <a href="https://github.com/TallesDiniz/ods-fatec-mc">ODS Fatec MC</a></sub>
 </p>
 
----
+<img src="assets/header-fellowship.svg" width="100%" alt="The Fellowship"/>
 
-<div align="center">
+<img src="assets/fellowship.svg" width="100%" alt="Forged in production: Automation, Power BI, SQL, Google Apps Script, PowerShell, Excel & Google Sheets, AI-assisted engineering. Crafted for the web: TypeScript, JavaScript, React, Tailwind CSS, Firebase, HTML & CSS, Git. Still in the forge: Python, AI agents & LLMs, FastAPI, Java & Spring Boot, Node.js, Next.js."/>
 
-### 🧙‍♂️ Words of the Wise (Random Dev Quote)
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+<img src="assets/header-forge.svg" width="100%" alt="In the Forge"/>
 
-*Travelers who have passed through the gates:*
+<img src="assets/forge.svg" width="100%" alt="Currently learning: AI Agents (DIO × Bradesco) and Power BI (Data Science Academy)."/>
 
-[![](https://visitcount.itsvg.in/api?id=TallesDiniz&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="assets/header-redbook.svg" width="100%" alt="The Red Book of Westmarch"/>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:3c3836,100:d79921&height=120&section=footer)
+<img src="assets/redbook.svg" width="100%" alt="GitHub chronicle: public repositories, languages by code volume"/>
 
-</div>
+<img src="assets/streak.svg" width="100%" alt="Contribution streak"/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Optional: the Fellowship walking through the contribution grid (needs .github/workflows/fellowship-snake.yml to run once)
+<p align="center"><img src="https://raw.githubusercontent.com/TallesDiniz/TallesDiniz/output/fellowship-snake.svg" width="100%" alt="Contribution walk"/></p>
+-->
+
+<img src="assets/header-palantir.svg" width="100%" alt="The Palantír"/>
+
+<img src="assets/palantir.svg" width="100%" alt="Contact"/>
+
+<p align="center">
+  <a href="https://linkedin.com/in/talles-diniz-dev"><img src="https://img.shields.io/badge/LinkedIn-talles--diniz--dev-0c2018?style=for-the-badge&logo=linkedin&logoColor=d9b862&labelColor=06120d" alt="LinkedIn"/></a>
+  <a href="mailto:tallessdiniz@gmail.com"><img src="https://img.shields.io/badge/E--mail-tallessdiniz%40gmail.com-0c2018?style=for-the-badge&logo=gmail&logoColor=d9b862&labelColor=06120d" alt="E-mail"/></a>
+</p>
+
+<img src="assets/footer.svg" width="100%" alt="Not all those who wander are lost."/>
