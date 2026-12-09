@@ -53,7 +53,7 @@
     </g>
     <g class="rise" style="animation-delay:0.8s">
       <g transform="translate(52,232)"><polygon points="0.00,-6.00 0.87,-2.11 4.24,-4.24 2.11,-0.87 6.00,0.00 2.11,0.87 4.24,4.24 0.87,2.11 0.00,6.00 -0.87,2.11 -4.24,4.24 -2.11,0.87 -6.00,0.00 -2.11,-0.87 -4.24,-4.24 -0.87,-2.11" fill="#d9b862"/></g>
-      <text x="70" y="240" font-family="'Cinzel Decorative', 'Cinzel', Georgia, serif" font-weight="700" font-size="26" fill="#f3dfa0">418</text>
+      <text x="70" y="240" font-family="'Cinzel Decorative', 'Cinzel', Georgia, serif" font-weight="700" font-size="26" fill="#f3dfa0">424</text>
       <text x="139" y="239" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#d4dcd9">contributions in the last year</text>
     </g>
 <path d="M470,40 L470,276" stroke="#d9b862" stroke-opacity=".25"/>
@@ -83,6 +83,6 @@
     <rect x="610" y="252" width="280" height="16" rx="8" fill="#1d3a2d"/>
     <rect x="610" y="252" width="31.8" height="16" rx="8" fill="#8fae9f" class="bar" style="animation-delay:1.15s"/>
     <text x="960" y="265" text-anchor="end" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-weight="600" font-size="15" fill="#8fae9f">3.0%</text>
-<text x="960" y="298" text-anchor="end" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" fill="#8fae9f" fill-opacity=".7">public repositories · updated 2026-12-08</text>
+<text x="960" y="298" text-anchor="end" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" fill="#8fae9f" fill-opacity=".7">public repositories · updated 2026-12-09</text>
 
 </svg>
