@@ -68,9 +68,9 @@
   <path d="M500,50 C504,56 503.5,61 500,63 C496.5,61 496,56 500,50 Z" fill="#ffb36b"/>
 </g>
 <g class="rise" style="animation-delay:.4s">
-  <text x="500" y="116" text-anchor="middle" font-family="'Cinzel Decorative', 'Cinzel', Georgia, serif" font-weight="700" font-size="40" fill="#f3dfa0">15</text>
+  <text x="500" y="116" text-anchor="middle" font-family="'Cinzel Decorative', 'Cinzel', Georgia, serif" font-weight="700" font-size="40" fill="#f3dfa0">0</text>
   <text x="500" y="174" text-anchor="middle" font-family="'Cinzel', Georgia, 'Times New Roman', serif" font-weight="600" font-size="14" letter-spacing="2.4" fill="#d9b862">CURRENT STREAK</text>
-  <text x="500" y="196" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" font-size="15.5" fill="#8fae9f">Nov 25 – Dec 9, 2026</text>
+  <text x="500" y="196" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" font-size="15.5" fill="#8fae9f">Dec 11, 2026</text>
 </g>
 
 <!-- Right: Longest Streak -->
